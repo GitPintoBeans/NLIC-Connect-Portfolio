@@ -75,4 +75,4 @@ Use the live public site above for visitor features. For a controlled member/lea
 The IP-based TLS certificate is short-lived; renewal simulation passed but actual future renewal has not been observed. The EC2 public IP is not fixed. Backup restoration, formal performance/load and accessibility testing, exhaustive browser coverage and live Resi playback remain unverified. The current privacy model supports public and leadership-only private requests; a separate anonymous submission mode is not implemented. General event attendance tracking and a full content-management system are future improvements. Prioritize a stable domain, monitored backups and operational review before real member onboarding.
 
 ## Final demonstration
-**Replace this sentence with your actual 5–10 minute recording link before submission.**
+(https://youtu.be/ttdTvcuk2Io)
