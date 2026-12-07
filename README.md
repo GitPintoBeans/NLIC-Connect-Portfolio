@@ -63,7 +63,7 @@ New Life Path uses a pending-review state so self-reported completion does not c
 - CST-452: authentication and invalid-input testing, role management, event controls, leadership review, volunteer management, dashboards, public pages, deployment and acceptance testing.
 - Local backend regression: 96 tests passed, no failures, errors or skips in the recorded run. Production packaging skipped tests and was not a second regression run.
 - Frontend lint: zero warnings and errors after the prayer fix; production build succeeded. The December 6 npm audit reported zero known findings after dependency updates.
-- AWS: verified HTTPS, HTTP redirect, private RDS connectivity with TLS 1.3, application health, desktop and phone access. The student reported successful cloud functional retesting after the confidential prayer correction.
+- AWS: verified HTTPS, HTTP redirect, private RDS connectivity with TLS 1.3, application health, desktop and phone access. Retrieved successful cloud functional retesting after the confidential prayer correction.
 
 ## Challenges and design tradeoffs
 An initial database connectivity timeout was resolved through a dedicated EC2/RDS security group pair. A later JDBC authentication failure was resolved by synchronizing the application credentials; certificate verification remained enabled. A dependency audit initially reported four high-severity findings; compatible package upgrades resolved the reported findings. Final acceptance exposed a UI defect: leadership could retrieve private prayer records from the secured API but the page requested only public records. A separate role-aware confidential section corrected the gap without exposing private requests to members.
